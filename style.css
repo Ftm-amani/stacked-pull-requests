@@ -74,3 +74,48 @@ nav a,
   color: white;
   text-decoration: none;
 }
+
+.features {
+  padding: 60px 40px;
+  background: #e2e8f0;
+  text-align: center;
+}
+
+.features h2 {
+  margin: 0;
+  font-size: 30px;
+}
+
+.feature-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+  max-width: 1000px;
+  margin: 30px auto 0;
+}
+
+.feature-card {
+  background: #f0f9ff;
+  padding: 24px;
+  border-radius: 12px;
+}
+
+.feature-card h3 {
+  margin-top: 0;
+  color: #1e293b;
+}
+
+.feature-card p {
+  color: #64748b;
+}
+
+@media (max-width: 700px) {
+  .features {
+    padding: 40px 20px;
+  }
+
+  .feature-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+}
