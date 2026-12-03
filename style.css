@@ -3,7 +3,15 @@ body {
   margin: 0;
   background: #f8fafc;
   color: #1e293b;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
 }
+
+main {
+  flex: 1;
+}
+
 .site-header {
   display: flex;
   justify-content: space-between;
